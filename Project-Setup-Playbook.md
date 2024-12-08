@@ -1,4 +1,5 @@
-## Migrate sql schemas to another local repo. (from Youtube video: https://www.youtube.com/watch?v=nyX_EygplXQ&t=328s&ab_channel=activenode)
+## Migrate sql schemas to another local repo. 
+(from Youtube video: https://www.youtube.com/watch?v=nyX_EygplXQ&t=328s&ab_channel=activenode)
 In the project where I have my schemas, I just do supbase db diff local_changes --db-url [local_db_url]
 
 ## Add on_auth_user_created trigger manually:
